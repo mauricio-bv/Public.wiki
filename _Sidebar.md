@@ -1,1 +1,1 @@
-Xamaring
+Xamarin
