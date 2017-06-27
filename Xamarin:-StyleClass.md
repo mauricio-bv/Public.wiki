@@ -1,0 +1,1 @@
+When using the StyleClass in XAML, the views don't render as expected
